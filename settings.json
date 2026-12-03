@@ -8,7 +8,7 @@
   "server": {
     "ip": "mychlp81.aternos.me",
     "port":27143,
-    "version": "",
+    "version": "1.21.11",
     "try-creative": false
   },
   "position": {
